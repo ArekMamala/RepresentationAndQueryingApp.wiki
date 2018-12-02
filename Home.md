@@ -28,7 +28,7 @@ post-edit
 Update Post--
 which updates the selected user in the database  
 
-movies
+movies.
 Movies page consists the Marflix logo with the navigation buttons and all the Marvel movies Starting of with the oldest(first marvel movie) and ending on the most recent one the movies are displayed as buttons with images once you click on that image it brings you to the IMDB website of the movie. 
 
  
